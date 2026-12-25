@@ -1,0 +1,11 @@
+{
+  "name": "cloud-climb",
+  "version": "1.0.0",
+  "description": "A 60-second cloud-hopping browser game. Open index.html to play.",
+  "main": "game.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "private": true
+}

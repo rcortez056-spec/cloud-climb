@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Cloud Climb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="game" width="400" height="600" aria-label="Cloud Climb game"></canvas>
+
+    <div id="hud" class="hidden" aria-live="off">
+      <div class="hud-box"><span class="hud-label">TIME</span><span id="hud-time">60</span></div>
+      <div class="hud-box"><span class="hud-label">HEIGHT</span><span id="hud-score">0 m</span></div>
+    </div>
+
+    <section id="screen-start" class="screen">
+      <h1>Cloud<br>Climb</h1>
+      <p class="tagline">Hop cloud to cloud. 60 seconds. How high can you go?</p>
+      <ul class="howto">
+        <li><kbd>&larr;</kbd> <kbd>&rarr;</kbd> to steer</li>
+        <li>Touch: hold the left or right side</li>
+        <li>Don't fall off the bottom!</li>
+      </ul>
+      <button id="btn-start" class="btn">Start</button>
+      <p class="hint">or press <kbd>Space</kbd></p>
+      <h2>Top 10</h2>
+      <ol id="board-start" class="board"></ol>
+    </section>
+
+    <section id="screen-over" class="screen hidden">
+      <h2 id="over-title">Time's up!</h2>
+      <p class="big-score"><span id="over-score">0</span> m</p>
+      <form id="name-form" class="hidden" autocomplete="off">
+        <label for="name-input">New high score! Your name:</label>
+        <input id="name-input" maxlength="10" placeholder="NAME" spellcheck="false">
+        <button type="submit" class="btn">Save</button>
+      </form>
+      <p id="over-msg" class="hint"></p>
+      <ol id="board-over" class="board"></ol>
+      <button id="btn-next" class="btn">Next player</button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
